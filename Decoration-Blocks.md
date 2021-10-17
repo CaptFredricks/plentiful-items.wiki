@@ -6,7 +6,9 @@ The **crate** is a storage block that functions essentially like a barrel.
 | -------- | -------- | ---------------- | ---- |
 | crate    | 2.5      | 2.5              | any  |
 
-**Crafting recipe**
+### Crafting
+
+#### As a recipe
 
 ```
 P S P
@@ -25,7 +27,9 @@ The **reinforced crate** is a storage block that functions much like a shulker b
 | ---------------- | -------- | ---------------- | ---------------------- |
 | reinforced_crate | 4        | 6                | iron pickaxe or higher |
 
-**Crafting recipe**
+### Crafting
+
+#### As a recipe
 
 ```
 I R I
