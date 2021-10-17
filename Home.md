@@ -8,3 +8,9 @@
 ### Decoration Blocks
 - [Crate](../wiki/Decoration-Blocks#crate)
 - [Reinforced Crate](../wiki/Decoration-Blocks#reinforced-crate)
+
+## Items
+### Materials
+- [Salt](../wiki/Materials#salt)
+- [Steel Ingot](../wiki/Materials#steel-ingot)
+- [Steel Rivet](../wiki/Materials#steel-rivet)
