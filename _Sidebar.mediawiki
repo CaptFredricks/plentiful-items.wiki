@@ -4,7 +4,7 @@ Blocks
 
 Items
 * Foods
-* Materials
+* [[Materials]]
 * Tools
 * Weapons
 * Armor
