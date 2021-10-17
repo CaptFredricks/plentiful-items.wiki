@@ -1,3 +1,10 @@
 Blocks
 * [[Building Blocks]]
 * [[Decoration Blocks]]
+
+Items
+* Foods
+* Materials
+* Tools
+* Weapons
+* Armor
