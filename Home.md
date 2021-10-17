@@ -2,9 +2,9 @@
 
 ## Blocks
 ### Building Blocks
-- [Block of Steel](../Building-Blocks#block-of-steel)
-- [Halite](../Building-Blocks#halite)
+- [Block of Steel](../wiki/Building-Blocks#block-of-steel)
+- [Halite](../wiki/Building-Blocks#halite)
 
 ### Decoration Blocks
-- [Crate](../Decoration-Blocks#crate)
-- [Reinforced Crate](../Decoration-Blocks#reinforced-crate)
+- [Crate](../wiki/Decoration-Blocks#crate)
+- [Reinforced Crate](../wiki/Decoration-Blocks#reinforced-crate)
