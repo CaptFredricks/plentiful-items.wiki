@@ -1,5 +1,7 @@
 ## Crate
 
+The **crate** is a storage block that functions essentially like a barrel.
+
 | Block ID | Hardness | Blast resistance | Tool |
 | -------- | -------- | ---------------- | ---- |
 | crate    | 2.5      | 2.5              | any  |
@@ -16,6 +18,8 @@ S => wood slab
 ```
 
 ## Reinforced Crate
+
+The **reinforced crate** is a storage block that functions much like a shulker box, but it is not impervious to explosions.
 
 | Block ID         | Hardness | Blast resistance | Tool                   |
 | ---------------- | -------- | ---------------- | ---------------------- |
