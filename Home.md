@@ -10,6 +10,21 @@
 - [Reinforced Crate](../wiki/Decoration-Blocks#reinforced-crate)
 
 ## Items
+### Foods
+- [Banana](../wiki/Foods#banana)
+- [Butter](../wiki/Foods#butter)
+- [Cheese](../wiki/Foods#cheese)
+- [Coconut](../wiki/Foods#coconut)
+- [Coconut Cream Pie](../wiki/Foods#coconut-cream-pie)
+- [Cooked Crab](../wiki/Foods#cooked-crab)
+- [Cooked Lobster](../wiki/Foods#cooked-lobster)
+- [Cooked Shrimp](../wiki/Foods#cooked-shrimp)
+- [Mango](../wiki/Foods#mango)
+- [Raw Crab](../wiki/Foods#raw-crab)
+- [Raw Lobster](../wiki/Foods#raw-lobster)
+- [Raw Shrimp](../wiki/Foods#raw-shrimp)
+- [Scrambled Egg](../wiki/Foods#scrambled-egg)
+
 ### Materials
 - [Salt](../wiki/Materials#salt)
 - [Steel Ingot](../wiki/Materials#steel-ingot)
