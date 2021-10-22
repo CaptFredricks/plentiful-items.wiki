@@ -14,3 +14,10 @@
 - [Salt](../wiki/Materials#salt)
 - [Steel Ingot](../wiki/Materials#steel-ingot)
 - [Steel Rivet](../wiki/Materials#steel-rivet)
+
+## Give command
+All items in this mod can be obtained legitimately in survival. To give yourself an item with commands, however, use:
+
+```
+/give @s plentifulitems:<item_id>
+```
