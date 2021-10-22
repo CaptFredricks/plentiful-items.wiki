@@ -30,6 +30,21 @@
 - [Steel Ingot](../wiki/Materials#steel-ingot)
 - [Steel Rivet](../wiki/Materials#steel-rivet)
 
+### Tools
+- Steel Axe
+- Steel Hoe
+- Steel Pickaxe
+- Steel Shovel
+
+### Weapons
+- Steel Sword
+
+### Armor
+- Steel Boots
+- Steel Chestplate
+- Steel Helmet
+- Steel Leggings
+
 ## Give command
 All items in this mod can be obtained legitimately in survival. To give yourself an item with commands, however, use:
 
