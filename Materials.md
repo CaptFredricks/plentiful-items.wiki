@@ -2,9 +2,9 @@
 
 **Salt** is used for crafting certain food items, such as butter and cheese. It drops when [halite](../wiki/Building-Blocks#halite) is mined.
 
-| Item ID | Stack size | Texture |
-| ------- | ---------- | :-----: |
-| salt    | 64         | ![salt](/CaptFredricks/plentiful-items/blob/master/src/main/resources/assets/plentifulitems/textures/item/salt.png)
+| Item ID | Stack size | Texture | Added |
+| ------- | ---------- | :-----: | ----- |
+| salt    | 64         | ![salt](/CaptFredricks/plentiful-items/blob/master/src/main/resources/assets/plentifulitems/textures/item/salt.png) | 1.0 |
 
 ### Crafting
 
@@ -28,9 +28,9 @@ Result: 2 cheese
 
 The **steel ingot** is an essential material for upgrading iron tools and weapons to steel ones, and is also used to make [blocks of steel](../wiki/Building-Blocks#block-of-steel) and [reinforced crates](../wiki/Decoration-Blocks#reinforced-crate).
 
-| Item ID     | Stack size | Texture |
-| ----------- | ---------- | :-----: |
-| steel_ingot | 64         | ![steel ingot](/CaptFredricks/plentiful-items/blob/master/src/main/resources/assets/plentifulitems/textures/item/steel_ingot.png)
+| Item ID     | Stack size | Texture | Added |
+| ----------- | ---------- | :-----: | ----- |
+| steel_ingot | 64         | ![steel ingot](/CaptFredricks/plentiful-items/blob/master/src/main/resources/assets/plentifulitems/textures/item/steel_ingot.png) | 1.0 |
 
 ### Crafting
 
@@ -62,9 +62,9 @@ Steel ingots can be used to upgrade any iron tool, weapon, or armor to steel. St
 
 The **steel rivet** is used to craft [reinforced crates](../wiki/Decoration-Blocks#reinforced-crate).
 
-| Item ID     | Stack size | Texture |
-| ----------- | ---------- | :-----: |
-| steel_rivet | 64         | ![steel rivet](/CaptFredricks/plentiful-items/blob/master/src/main/resources/assets/plentifulitems/textures/item/steel_rivet.png)
+| Item ID     | Stack size | Texture | Added |
+| ----------- | ---------- | :-----: | ----- |
+| steel_rivet | 64         | ![steel rivet](/CaptFredricks/plentiful-items/blob/master/src/main/resources/assets/plentifulitems/textures/item/steel_rivet.png) | 1.0 |
 
 ### Crafting
 
