@@ -3,7 +3,7 @@ Blocks
 * [[Decoration Blocks]]
 
 Items
-* Foods
+* [[Foods]]
 * [[Materials]]
 * Tools
 * Weapons
