@@ -1,0 +1,1 @@
+Mod created by CaptFredricks. Download it [on Planet Minecraft](https://www.planetminecraft.com/mod/plentiful-items/)!
