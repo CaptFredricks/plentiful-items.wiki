@@ -2,9 +2,9 @@
 
 The **block of steel** is a purely decorational block akin to the block of iron or block of gold.
 
-| Block ID    | Hardness | Blast resistance | Tool                   | Texture |
-| ----------- | -------- | ---------------- | ---------------------- | :-----: |
-| steel_block | 5        | 6                | iron pickaxe or higher | ![block of steel](/CaptFredricks/plentiful-items/blob/master/src/main/resources/assets/plentifulitems/textures/block/steel_block.png)
+| Block ID    | Hardness | Blast resistance | Tool                   | Texture | Added |
+| ----------- | -------- | ---------------- | ---------------------- | :-----: | ----- |
+| steel_block | 5        | 6                | iron pickaxe or higher | ![block of steel](/CaptFredricks/plentiful-items/blob/master/src/main/resources/assets/plentifulitems/textures/block/steel_block.png) | 1.0 |
 
 ### Crafting
 
@@ -35,6 +35,6 @@ Result: 9 steel ingots
 
 **Halite** is an ore block that drops salt when mined.
 
-| Block ID | Hardness | Blast resistance | Tool                    | Texture |
-| -------- | -------- | ---------------- | ----------------------- | :-----: |
-| halite   | 2        | 2.5              | stone pickaxe or higher | ![halite](/CaptFredricks/plentiful-items/blob/master/src/main/resources/assets/plentifulitems/textures/block/halite.png)
+| Block ID | Hardness | Blast resistance | Tool                    | Texture | Added |
+| -------- | -------- | ---------------- | ----------------------- | :-----: | ----- |
+| halite   | 2        | 2.5              | stone pickaxe or higher | ![halite](/CaptFredricks/plentiful-items/blob/master/src/main/resources/assets/plentifulitems/textures/block/halite.png) | 1.0 |
