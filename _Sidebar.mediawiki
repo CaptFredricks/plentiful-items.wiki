@@ -5,6 +5,6 @@ Blocks
 Items
 * [[Foods]]
 * [[Materials]]
-* Tools
-* Weapons
-* Armor
+* [[Tools]]
+* [[Weapons]]
+* [[Armor]]
