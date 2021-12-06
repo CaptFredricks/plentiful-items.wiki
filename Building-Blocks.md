@@ -33,7 +33,7 @@ Result: 9 steel ingots
 
 ## Halite
 
-**Halite** is an ore block that drops salt when mined.
+**Halite** is an ore block that drops [salt](../wiki/Materials#salt) when mined.
 
 | Block ID | Hardness | Blast resistance | Tool                    | Texture | Added |
 | -------- | -------- | ---------------- | ----------------------- | :-----: | ----- |
