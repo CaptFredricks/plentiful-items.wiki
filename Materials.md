@@ -56,7 +56,7 @@ Steel ingots are smelted from iron ingots either in a furnace or blast furnace.
 
 ### Smithing
 
-Steel ingots can be used to upgrade any iron tool, weapon, or armor to steel. Steel items have similar damage and speed values to iron, but they have higher durability.
+Steel ingots can be used to upgrade any iron tool, weapon, or armor to steel. Steel items have similar damage and speed values to iron, but they have significantly higher durability.
 
 ## Steel Rivet
 
