@@ -4,7 +4,9 @@ The **banana** is a food item that has a 0.5% chance to drop from jungle leaves.
 
 | Item ID | Stack size | Hunger | Saturation | Texture | Added |
 | ------- | ---------- | ------ | ---------- | :-----: | ----- |
-| banana  | 64         | 4      | 0.6        | ![banana](/CaptFredricks/plentiful-items/blob/master/src/main/resources/assets/plentifulitems/textures/item/banana.png) | 1.0 |
+| banana  | 64         | 4      | 0.6        | ![banana][banana] | 1.0 |
+
+[banana]: ../raw/master/src/main/resources/assets/plentifulitems/textures/item/banana.png "Banana"
 
 ## Butter
 
@@ -12,7 +14,9 @@ The **banana** is a food item that has a 0.5% chance to drop from jungle leaves.
 
 | Item ID | Stack size | Hunger | Saturation | Texture | Added |
 | ------- | ---------- | ------ | ---------- | :-----: | ----- |
-| butter  | 64         | n/a    | n/a        | ![butter](/CaptFredricks/plentiful-items/blob/master/src/main/resources/assets/plentifulitems/textures/item/butter.png) | 1.0 |
+| butter  | 64         | n/a    | n/a        | ![butter][butter] | 1.0 |
+
+[butter]: ../raw/master/src/main/resources/assets/plentifulitems/textures/item/butter.png "Butter"
 
 ### Crafting
 
@@ -38,7 +42,9 @@ Result: 1 scrambled egg
 
 | Item ID | Stack size | Hunger | Saturation | Texture | Added |
 | ------- | ---------- | ------ | ---------- | :-----: | ----- |
-| cheese  | 64         | 6      | 0.8        | ![cheese](/CaptFredricks/plentiful-items/blob/master/src/main/resources/assets/plentifulitems/textures/item/cheese.png) | 1.0 |
+| cheese  | 64         | 6      | 0.8        | ![cheese][cheese] | 1.0 |
+
+[cheese]: ../raw/master/src/main/resources/assets/plentifulitems/textures/item/cheese.png "Cheese"
 
 ### Crafting
 
@@ -55,7 +61,9 @@ The **coconut** is a food item that has a 0.5% chance to drop from jungle leaves
 
 | Item ID | Stack size | Hunger | Saturation | Texture | Added |
 | ------- | ---------- | ------ | ---------- | :-----: | ----- |
-| coconut | 64         | 4      | 0.6        | ![coconut](/CaptFredricks/plentiful-items/blob/master/src/main/resources/assets/plentifulitems/textures/item/coconut.png) | 1.0 |
+| coconut | 64         | 4      | 0.6        | ![coconut][coconut] | 1.0 |
+
+[coconut]: ../raw/master/src/main/resources/assets/plentifulitems/textures/item/coconut.png "Coconut"
 
 ### Crafting
 
@@ -74,7 +82,9 @@ Result: 1 coconut cream pie
 
 | Item ID           | Stack size | Hunger | Saturation | Texture | Added |
 | ----------------- | ---------- | ------ | ---------- | :-----: | ----- |
-| coconut_cream_pie | 64         | 8      | 0.6        | ![coconut cream pie](/CaptFredricks/plentiful-items/blob/master/src/main/resources/assets/plentifulitems/textures/item/coconut_cream_pie.png) | 1.0 |
+| coconut_cream_pie | 64         | 8      | 0.6        | ![coconut cream pie][coconut_cream_pie] | 1.0 |
+
+[coconut_cream_pie]: ../raw/master/src/main/resources/assets/plentifulitems/textures/item/coconut_cream_pie.png "Coconut cream pie"
 
 ### Crafting
 
@@ -91,7 +101,9 @@ Result: 1 coconut cream pie
 
 | Item ID     | Stack size | Hunger | Saturation | Texture | Added |
 | ----------- | ---------- | ------ | ---------- | :-----: | ----- |
-| cooked_crab | 64         | 5      | 1.3        | ![cooked crab](/CaptFredricks/plentiful-items/blob/master/src/main/resources/assets/plentifulitems/textures/item/cooked_crab.png) | 1.0 |
+| cooked_crab | 64         | 5      | 1.3        | ![cooked crab][cooked_crab] | 1.0 |
+
+[cooked_crab]: ../raw/master/src/main/resources/assets/plentifulitems/textures/item/cooked_crab.png "Cooked crab"
 
 ## Cooked Lobster
 
@@ -99,7 +111,9 @@ Result: 1 coconut cream pie
 
 | Item ID        | Stack size | Hunger | Saturation | Texture | Added |
 | -------------- | ---------- | ------ | ---------- | :-----: | ----- |
-| cooked_lobster | 64         | 7      | 1.6        | ![cooked lobster](/CaptFredricks/plentiful-items/blob/master/src/main/resources/assets/plentifulitems/textures/item/cooked_lobster.png) | 1.0 |
+| cooked_lobster | 64         | 7      | 1.6        | ![cooked lobster][cooked_lobster] | 1.0 |
+
+[cooked_lobster]: ../raw/master/src/main/resources/assets/plentifulitems/textures/item/cooked_lobster.png "Cooked lobster"
 
 ## Cooked Shrimp
 
@@ -107,7 +121,9 @@ Result: 1 coconut cream pie
 
 | Item ID       | Stack size | Hunger | Saturation | Texture | Added |
 | ------------- | ---------- | ------ | ---------- | :-----: | ----- |
-| cooked_shrimp | 64         | 3      | 1.0        | ![cooked shrimp](/CaptFredricks/plentiful-items/blob/master/src/main/resources/assets/plentifulitems/textures/item/cooked_shrimp.png) | 1.0 |
+| cooked_shrimp | 64         | 3      | 1.0        | ![cooked shrimp][cooked_shrimp] | 1.0 |
+
+[cooked_shrimp]: ../raw/master/src/main/resources/assets/plentifulitems/textures/item/cooked_shrimp.png "Cooked shrimp"
 
 ## Mango
 
@@ -115,7 +131,9 @@ The **mango** is a food item that has a 0.5% chance to drop from jungle leaves.
 
 | Item ID | Stack size | Hunger | Saturation | Texture | Added |
 | ------- | ---------- | ------ | ---------- | :-----: | ----- |
-| mango   | 64         | 4      | 0.6        | ![mango](/CaptFredricks/plentiful-items/blob/master/src/main/resources/assets/plentifulitems/textures/item/mango.png) | 1.0 |
+| mango   | 64         | 4      | 0.6        | ![mango][mango] | 1.0 |
+
+[mango]: ../raw/master/src/main/resources/assets/plentifulitems/textures/item/mango.png "Mango"
 
 ## Raw Crab
 
@@ -123,7 +141,9 @@ The **raw crab** is a non-edible food item that drops from fishing.
 
 | Item ID | Stack size | Hunger | Saturation | Texture | Added |
 | ------- | ---------- | ------ | ---------- | :-----: | ----- |
-| crab    | 64         | n/a    | n/a        | ![raw crab](/CaptFredricks/plentiful-items/blob/master/src/main/resources/assets/plentifulitems/textures/item/crab.png) | 1.0 |
+| crab    | 64         | n/a    | n/a        | ![raw crab][crab] | 1.0 |
+
+[crab]: ../raw/master/src/main/resources/assets/plentifulitems/textures/item/crab.png "Raw crab"
 
 ### Cooking
 
@@ -135,7 +155,9 @@ The **raw lobster** is a non-edible food item that drops from fishing.
 
 | Item ID | Stack size | Hunger | Saturation | Texture | Added |
 | ------- | ---------- | ------ | ---------- | :-----: | ----- |
-| lobster | 64         | n/a    | n/a        | ![raw lobster](/CaptFredricks/plentiful-items/blob/master/src/main/resources/assets/plentifulitems/textures/item/lobster.png) | 1.0 |
+| lobster | 64         | n/a    | n/a        | ![raw lobster][lobster] | 1.0 |
+
+[lobster]: ../raw/master/src/main/resources/assets/plentifulitems/textures/item/lobster.png "Raw lobster"
 
 ### Cooking
 
@@ -147,7 +169,9 @@ The **raw shrimp** is a non-edible food item that drops from fishing.
 
 | Item ID | Stack size | Hunger | Saturation | Texture | Added |
 | ------- | ---------- | ------ | ---------- | :-----: | ----- |
-| shrimp  | 64         | n/a    | n/a        | ![raw shrimp](/CaptFredricks/plentiful-items/blob/master/src/main/resources/assets/plentifulitems/textures/item/shrimp.png) | 1.0 |
+| shrimp  | 64         | n/a    | n/a        | ![raw shrimp][shrimp] | 1.0 |
+
+[shrimp]: ../raw/master/src/main/resources/assets/plentifulitems/textures/item/shrimp.png "Raw shrimp"
 
 ### Cooking
 
@@ -159,7 +183,9 @@ The **scrambled egg** is a food item that is crafted with eggs and butter.
 
 | Item ID       | Stack size | Hunger | Saturation | Texture | Added |
 | ------------- | ---------- | ------ | ---------- | :-----: | ----- |
-| scrambled_egg | 64         | 8      | 1.3        | ![scrambled egg](/CaptFredricks/plentiful-items/blob/master/src/main/resources/assets/plentifulitems/textures/item/scrambled_egg.png) | 1.0 |
+| scrambled_egg | 64         | 8      | 1.3        | ![scrambled egg][scrambled_egg] | 1.0 |
+
+[scrambled_egg]: ../raw/master/src/main/resources/assets/plentifulitems/textures/item/scrambled_egg.png "Scrambled egg"
 
 ### Crafting
 
