@@ -22,7 +22,7 @@ The **steel hoe** is an upgrade to the iron hoe. Its most notable advantage is s
 | --------- | ---------- | :-----: | ----- |
 | steel_hoe | 504        | ![steel hoe][steel_hoe] | 1.0 |
 
-[steel_hoe]: (../raw/master/src/main/resources/assets/plentifulitems/textures/item/steel_hoe.png "Steel hoe"
+[steel_hoe]: ../raw/master/src/main/resources/assets/plentifulitems/textures/item/steel_hoe.png "Steel hoe"
 
 ### Smithing
 
