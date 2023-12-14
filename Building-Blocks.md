@@ -6,7 +6,7 @@ The **block of steel** is a purely decorational block akin to the block of iron 
 | ----------- | -------- | ---------------- | ---------------------- | :-----: | ----- |
 | steel_block | 5        | 6                | iron pickaxe or higher | ![block of steel][steel_block] | 1.0 |
 
-[steel_block]: ../../raw/master/src/main/resources/assets/plentifulitems/textures/block/steel_block.png "Block of steel"
+[steel_block]: ../raw/master/src/main/resources/assets/plentifulitems/textures/block/steel_block.png "Block of steel"
 
 ### Crafting
 
