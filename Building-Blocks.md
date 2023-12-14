@@ -41,4 +41,4 @@ Result: 9 steel ingots
 | -------- | -------- | ---------------- | ----------------------- | :-----: | ----- |
 | halite   | 2        | 2.5              | stone pickaxe or higher | ![halite][halite] | 1.0 |
 
-[halite]: ../../raw/master/src/main/resources/assets/plentifulitems/textures/block/halite.png "Halite"
+[halite]: ../raw/master/src/main/resources/assets/plentifulitems/textures/block/halite.png "Halite"
