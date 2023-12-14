@@ -4,7 +4,9 @@ The **block of steel** is a purely decorational block akin to the block of iron 
 
 | Block ID    | Hardness | Blast resistance | Tool                   | Texture | Added |
 | ----------- | -------- | ---------------- | ---------------------- | :-----: | ----- |
-| steel_block | 5        | 6                | iron pickaxe or higher | ![block of steel](/CaptFredricks/plentiful-items/blob/master/src/main/resources/assets/plentifulitems/textures/block/steel_block.png) | 1.0 |
+| steel_block | 5        | 6                | iron pickaxe or higher | ![block of steel][steel_block] | 1.0 |
+
+[steel_block]: ../../raw/master/src/main/resources/assets/plentifulitems/textures/block/steel_block.png "Block of steel"
 
 ### Crafting
 
@@ -37,4 +39,6 @@ Result: 9 steel ingots
 
 | Block ID | Hardness | Blast resistance | Tool                    | Texture | Added |
 | -------- | -------- | ---------------- | ----------------------- | :-----: | ----- |
-| halite   | 2        | 2.5              | stone pickaxe or higher | ![halite](/CaptFredricks/plentiful-items/blob/master/src/main/resources/assets/plentifulitems/textures/block/halite.png) | 1.0 |
+| halite   | 2        | 2.5              | stone pickaxe or higher | ![halite][halite] | 1.0 |
+
+[halite]: ../../raw/master/src/main/resources/assets/plentifulitems/textures/block/halite.png "Halite"
