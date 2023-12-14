@@ -4,7 +4,9 @@
 
 | Item ID | Stack size | Texture | Added |
 | ------- | ---------- | :-----: | ----- |
-| salt    | 64         | ![salt](/CaptFredricks/plentiful-items/blob/master/src/main/resources/assets/plentifulitems/textures/item/salt.png) | 1.0 |
+| salt    | 64         | ![salt][salt] | 1.0 |
+
+[salt]: ../raw/master/src/main/resources/assets/plentifulitems/textures/item/salt.png "Salt"
 
 ### Crafting
 
@@ -30,7 +32,9 @@ The **steel ingot** is an essential material for upgrading iron tools and weapon
 
 | Item ID     | Stack size | Texture | Added |
 | ----------- | ---------- | :-----: | ----- |
-| steel_ingot | 64         | ![steel ingot](/CaptFredricks/plentiful-items/blob/master/src/main/resources/assets/plentifulitems/textures/item/steel_ingot.png) | 1.0 |
+| steel_ingot | 64         | ![steel ingot][steel_ingot] | 1.0 |
+
+[steel_ingot]: ../raw/master/src/main/resources/assets/plentifulitems/textures/item/steel_ingot.png "Steel ingot"
 
 ### Crafting
 
@@ -64,7 +68,9 @@ The **steel rivet** is used to craft [reinforced crates](../wiki/Decoration-Bloc
 
 | Item ID     | Stack size | Texture | Added |
 | ----------- | ---------- | :-----: | ----- |
-| steel_rivet | 64         | ![steel rivet](/CaptFredricks/plentiful-items/blob/master/src/main/resources/assets/plentifulitems/textures/item/steel_rivet.png) | 1.0 |
+| steel_rivet | 64         | ![steel rivet][steel_rivet] | 1.0 |
+
+[steel_rivet]: ../raw/master/src/main/resources/assets/plentifulitems/textures/item/steel_rivet.png "Steel rivet"
 
 ### Crafting
 
